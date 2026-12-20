@@ -1,0 +1,10 @@
+services:
+  task-api-dev:
+    build: .
+    image: task-manager-api:local
+    container_name: task-api-dev
+    ports:
+      - "8000:8000"
+    environment:
+      APP_ENV: dev
+    restart: unless-stopped

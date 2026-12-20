@@ -1,0 +1,10 @@
+services:
+  task-api-test:
+    build: .
+    image: task-manager-api:local
+    container_name: task-api-test
+    ports:
+      - "8001:8000"
+    environment:
+      APP_ENV: test
+    restart: unless-stopped
